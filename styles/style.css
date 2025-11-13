@@ -1,0 +1,639 @@
+/* CSS Page Titre */
+
+#body0 {
+    background-color: rgb(141, 124, 104);
+    color: white;
+    font-family: Pirata One;
+}
+
+
+.titre{
+    position: relative;
+    top: 16px;
+    text-align: center;
+    font-size: 100px;
+    color: rgb(255, 255, 255);
+    background-color: rgba(180, 165, 142, 0.329);
+}
+
+.scene {
+    position: relative;
+    width: 1075px;
+    height: 875px;
+    background-color: #e2ebd7;
+    margin: 24px auto;
+    background: url("https://images.pexels.com/photos/220580/pexels-photo-220580.jpeg") center/cover;
+}
+
+#commencer {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    top: 275px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.404);
+    padding: 30px 20px;
+    font-size: 30px;
+}
+
+#laPorte{
+    color: rgba(255, 123, 0, 0.726);
+}
+
+#lienPorte {
+    position: absolute;
+    width: 260px;
+    height: 355px;
+    right: 420px;
+    bottom: 72px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}
+
+#lienPorte:hover{
+    background-color: rgba(255, 123, 0, 0.164);
+}
+
+/* CSS Scène 1 */
+
+#body1 {
+    font-family: Pirata One;
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    background-color: rgb(83, 158, 158);
+}
+
+.imagePageIntro {
+    position: relative;
+    width: 1100px;
+    height: 875px;
+    background-color: #e2ebd7;
+    margin: 24px auto;
+    background: url("https://images.pexels.com/photos/19197354/pexels-photo-19197354.jpeg") center/cover;
+}
+
+#mauvais {
+color: rgb(255, 0, 0);
+}
+
+p {
+    position: relative;
+    font-size: 35px;
+    text-align: center;
+    top: 100px;
+    background-color: rgba(0, 0, 0, 0.452);
+    
+}
+
+#choix1 {
+position: relative;
+text-align: center;
+font-size: 30px;
+top: 300px;
+background-color: rgba(209, 30, 30, 0.281);
+color: rgb(255, 255, 253);
+
+}
+
+#button1 {
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.397);
+padding: 20px 30px;
+font-size: 30px;
+font-family: Pirata One;
+border: none;
+position: relative;
+top: 300px;
+cursor: pointer;
+}
+
+#button2 {
+color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.397);
+padding: 20px 30px;
+font-size: 30px;
+font-family: Pirata One;
+border: none;
+position: relative;
+top: 300px;
+cursor: pointer;
+
+}
+
+/* CSS Scène 1 (NON) */
+
+#body2 {
+    font-family: Pirata One;
+background-color: dimgray;
+text-align: center;
+font-size: 50px;
+color: white;
+
+}
+
+.imagePageRetour {
+position: relative;
+width: 1400px;
+height: 900px;
+margin: 2px auto;
+    background: url("https://images.pexels.com/photos/226746/pexels-photo-226746.jpeg") center/cover;
+}
+
+p {
+    position: relative;
+    top: 70px;
+}
+
+
+#ignorer {
+color: rgb(255, 0, 0);
+    background-color: rgba(255, 255, 255, 0);
+padding: 20px 30px;
+font-size: 40px;
+font-family: Pirata One;
+border: none;
+position: relative;
+display: inline-block;
+transform: rotate(-26deg);
+top: 280px;
+left: 30px;
+cursor: pointer;
+
+}
+
+#demitour {
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+padding: 20px 30px;
+font-size: 40px;
+font-family: Pirata One;
+border: none;
+position: relative;
+display: inline-block;
+transform: rotate(-24deg);
+top: 350px;
+right: 250px;
+cursor: pointer;
+}
+
+/* CSS Fin 1 */
+
+#body3 {
+    font-family: Pirata One;
+    background-color: black;
+}
+
+.imagePrison {
+    position: relative;
+    width: 1500px;
+    height: 900px;
+    margin: 2px auto;
+    
+    background: url("https://images.pexels.com/photos/11105515/pexels-photo-11105515.jpeg") center/cover;
+}
+
+p {
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.301);
+}
+
+
+#criminel {
+    color: red;
+}
+
+#prison {
+    position: relative;
+    top: 200px;
+
+}
+
+#emprisonné {
+
+    color: red;
+}
+
+#fin {
+background-color: rgba(0, 0, 0, 0);
+    color: rgb(255, 255, 255);
+    position: relative;
+    top: 200px;
+    font-size: 100px;
+}
+
+#recommencer {
+color: rgb(0, 0, 0);
+    background-color: rgba(255, 255, 255, 0.404);
+padding: 20px 30px;
+font-size: 30px;
+font-family: Pirata One;
+border: none;
+position: relative;
+top: 250px;
+left: 650px;
+cursor: pointer;
+
+}
+
+/* CSS Scène 2 */
+
+#body4 {
+    background-color: rgb(61, 1, 1);
+    font-family: Pirata One;
+}
+
+.reine {
+    position: relative;
+    background: url("https://images.pexels.com/photos/16287971/pexels-photo-16287971.jpeg") center/cover;
+    width: 900px;
+    height: 900px;
+    margin: 2px auto;
+}
+
+#jardin {
+
+color: rgb(255, 255, 255);
+    background-color: rgba(4, 114, 19, 0.555);
+padding: 20px 30px;
+font-size: 30px;
+font-family: Pirata One;
+border: none;
+position: relative;
+top: 500px;
+left: 300px;
+cursor: pointer;
+
+}
+
+/* CSS Scène 3 */
+
+#body5 {
+    background-color: black;
+    font-family: MedievalSharp;
+}
+
+.sword {
+    position: relative;
+    width: 1000px;
+    height: 800px;
+    margin: 2px auto;
+    background: url("https://images.unsplash.com/photo-1645835870529-0bdbe31c5553?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") center/cover;
+}
+
+.regardsombre {
+    position: relative;
+display: block;
+    width: 500px;
+margin: auto;
+top: 1500px;
+}
+
+#shadow {
+    position: relative;
+    top: 850px;
+}
+
+#obscure {
+color: rgb(73, 73, 73);
+
+}
+
+
+
+
+#mystere {
+    position: relative;
+top: 800px;
+
+}
+
+#lienepee {
+     position: absolute;
+    width: 105px;
+    height: 190px;
+    right: 897px;
+    bottom: 535px;
+    border-top-left-radius: 1000px;
+    border-top-right-radius: 1000px;
+}
+
+#lienepee:hover {
+    background-color: rgba(255, 255, 255, 0.103);
+}
+
+#pasprendre {
+color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.103);
+padding: 20px 30px;
+font-size: 30px;
+font-family: MedievalSharp;
+border: none;
+position: relative;
+top: 500px;
+left: 375px;
+cursor: pointer;
+
+}
+
+
+/* CSS Scène 4 */
+
+#body6 {
+
+    background-color: rgb(22, 30, 31);
+    font-family: MedievalSharp;
+}
+
+#gotsword {
+
+position: relative;
+width: 1000px;
+height: 900px;
+
+}
+
+
+#mastersword {
+
+    position: absolute;
+    right: 150px;
+    font-size: 40px;
+    bottom: 1000px;
+}
+
+#dragonsong {
+    color: rgb(255, 255, 255);
+    background-color: rgba(255, 9, 9, 0.384);
+padding: 20px 30px;
+font-size: 30px;
+font-family: MedievalSharp;
+border: none;
+position: relative;
+bottom: 200px;
+right: 50px;
+cursor: pointer;
+}
+
+#roar {
+    position: relative;
+    bottom: 450px;
+    left: 250px;
+}
+
+
+
+
+/* CSS Scène 4 (alternative) */
+
+#body7 {
+background-color: rgb(0, 0, 0);
+font-family: MedievalSharp;
+}
+
+
+#madking {
+   position: relative;
+    width: 800px;
+    height: 700px;
+    margin: 2px auto;
+    left: 500px;
+}
+
+#takesword {
+
+color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.103);
+padding: 20px 30px;
+font-size: 60px;
+font-family: MedievalSharp;
+border: none;
+position: relative;
+bottom: 500px;
+left: 20px;
+cursor: pointer;
+
+}
+
+#refusersword {
+
+color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.103);
+padding: 20px 30px;
+font-size: 60px;
+font-family: MedievalSharp;
+border: none;
+position: relative;
+bottom: 500px;
+left: 1000px;
+cursor: pointer;
+
+
+}
+
+/* CSS Scène 5 */
+
+#body8 {
+
+background-color: rgb(55, 66, 66);
+font-family: MedievalSharp;
+
+}
+#dragon {
+width: 1200px;
+height: 900px;
+margin: 2px auto;
+background: url("https://cdn.pixabay.com/photo/2024/06/04/10/07/black-dragon-8808267_960_720.png") center/cover;
+
+}
+
+#ending {
+
+color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+padding: 20px 30px;
+font-size: 100px;
+font-family: MedievalSharp;
+border: none;
+position: relative;
+top: 400px;
+left: 550px;
+cursor: pointer;
+
+}
+
+
+
+/* CSS Scène 5 (alternative) */
+
+#body9 {
+    background-color: rgb(0, 36, 0);
+    font-family: MedievalSharp;
+    
+}
+
+#battle {
+    position: relative;
+    width: 720px;
+    left: 600px;
+    
+}
+
+#whowins {
+position: relative;
+font-size: 40px;
+
+}
+
+#redking {
+
+    color: rgb(197, 6, 6);
+}
+
+
+
+#lienyouwin {
+position: absolute;
+width: 100px;
+height: 100px;
+right: 1005px;
+bottom: 620px;
+border-radius: 200px;
+}
+   
+
+#lienyouwin:hover {
+background-color: rgba(44, 167, 6, 0.137);
+}
+
+#lienkingwin {
+position: absolute;
+width: 130px;
+height: 175px;
+right: 795px;
+bottom: 670px;
+border-radius: 100px;
+display: inline-block;
+transform: rotate(-10deg);
+}
+
+#lienkingwin:hover {
+
+    background-color: rgba(255, 0, 0, 0.089);
+}
+
+/* CSS Fin 2 */
+
+#body10 {
+background-color: rgba(17, 17, 17, 0.863);
+font-family: MedievalSharp;
+
+}
+
+
+#fin2 {
+position: relative;
+width: 1000px;
+height: 800px;
+margin: 2px auto;
+    background: url("https://cdn.pixabay.com/photo/2024/05/08/10/08/mountains-8747922_1280.jpg") center/cover; 
+}
+
+#tryagain {
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0);
+padding: 20px 30px;
+font-size: 40px;
+font-family: MedievalSharp;
+border: none;
+position: relative;
+top: 450px;
+left: 350px;
+cursor: pointer;
+
+}
+
+
+#end2 {
+    background-color: rgba(240, 255, 255, 0);
+    font-size: 60px;
+    top: 400px;
+}
+
+
+#fault {
+    color: rgb(233, 3, 3);
+}
+
+/* CSS Fin(Good) */
+
+#body11 {
+    background-color: rgba(163, 209, 163, 0.986);
+    font-family: MedievalSharp;
+}
+
+#newking {
+    position: relative;
+    height: 750px;
+    width: 800px;
+    left: 550px;
+}
+
+#crowd {
+    position: inherit;
+    
+}
+
+#newpath {
+color: rgb(255, 255, 255);
+    background-color: rgba(73, 34, 2, 0.322);
+padding: 20px 30px;
+font-size: 40px;
+font-family: MedievalSharp;
+border: none;
+position: relative;
+bottom: 300px;
+left: 750px;
+cursor: pointer;
+
+}
+
+/* CSS Fin(Bad) */
+
+#body12 {
+    background-color: rgb(58, 1, 1);
+    font-family: MedievalSharp;
+}
+
+#takesoul {
+    position: relative;
+    height: 750px;
+    width: 800px;
+    left: 550px;
+}
+
+#badhand {
+    position: initial;
+}
+
+#restart {
+    position: relative;
+    bottom: 800px;
+    color: white;
+}
+
+#liensoul {
+position: absolute;
+    width: 60px;
+    height: 60px;
+    right: 920px;
+    bottom: 575px;
+   border-radius: 200px;
+    
+}
+
+#liensoul:hover {
+background-color: rgba(245, 184, 17, 0.137);
+}
